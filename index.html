@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GastanGO - Panel Web</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            <span class="material-icons">account_balance_wallet</span>
+            <h2>GastanGO</h2>
+        </div>
+        <div class="user-info">
+            <span>Usuario Demo</span>
+            <span class="material-icons">account_circle</span>
+        </div>
+    </nav>
+
+    <main class="container">
+        
+        <header class="dashboard-header">
+            <h1>Mis Finanzas</h1>
+            <p>Resumen de movimientos recientes</p>
+        </header>
+
+        <div class="card control-panel">
+            <div class="card-header">
+                <h3>Simulación de Peticiones HTTP</h3>
+                <span class="badge">Práctica 05</span>
+            </div>
+            <div class="card-body">
+                <p>Haz clic para simular la carga de transacciones desde el servidor.</p>
+                
+                <button id="btnGet" class="btn-primary">
+                    <span class="material-icons">cloud_download</span>
+                    Cargar Transacciones (GET)
+                </button>
+            </div>
+        </div>
+
+        <div class="card results-panel">
+            <h3>Historial de Movimientos</h3>
+            
+            <div id="resultado" class="transaction-list">
+                <div class="placeholder-text">
+                    No hay datos cargados. Presiona el botón para consultar a la API.
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
